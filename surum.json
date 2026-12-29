@@ -1,7 +1,7 @@
 {
-  "kod": 11,
-  "ad": "2.0",
-  "dosya": "tonyu-11.apk",
-  "sha256": "040793e239778fb30d8fe2764c1a205bf609c118b8d5fbb91a3a27cbf0a5091f",
-  "notlar": "Yazarak sorunca sessizce yazıyla cevap veriyor. \"Sessiz cevap ver\" ya da \"sesli konuş\" deyince anlıyor."
+  "kod": 12,
+  "ad": "2.1",
+  "dosya": "tonyu-12.apk",
+  "sha256": "a172757e36dbc78c1e3a5875273f1f3690350aa4b9b211c6eadf20998a82d798",
+  "notlar": "Yeni işler: internet araması, hava durumu, takvim, SMS, fener, ses, müzik, pil, tarla ve masraf kaydı. Kendi komutlarını da öğretebilirsin."
 }
