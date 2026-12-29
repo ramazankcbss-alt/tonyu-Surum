@@ -1,7 +1,7 @@
 {
-  "kod": 10,
-  "ad": "1.9",
-  "dosya": "tonyu-10.apk",
-  "sha256": "532d0b43f0333578e806f6b96f2d76c9ca6778332b866cb02f0b7f29cb43e80e",
-  "notlar": "\"Yav\", \"valla\" gibi sözleri bıraktı; düzgün ve içten konuşuyor."
+  "kod": 11,
+  "ad": "2.0",
+  "dosya": "tonyu-11.apk",
+  "sha256": "040793e239778fb30d8fe2764c1a205bf609c118b8d5fbb91a3a27cbf0a5091f",
+  "notlar": "Yazarak sorunca sessizce yazıyla cevap veriyor. \"Sessiz cevap ver\" ya da \"sesli konuş\" deyince anlıyor."
 }
