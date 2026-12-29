@@ -1,7 +1,7 @@
 {
-  "kod": 7,
-  "ad": "1.6",
-  "dosya": "tonyu-7.apk",
-  "sha256": "e6f6f4a78fb3d93ebec407383f383f7a2e7ef029be763e92f560e7f3f4eacd3e",
-  "notlar": "Adı artık Reis, simgesi de gemi dümeni oldu. Konuşmaların ve Defter'in yerinde."
+  "kod": 8,
+  "ad": "1.7",
+  "dosya": "tonyu-8.apk",
+  "sha256": "4884643ee4b3ed392346f14c27ab5396595d99a012b85191d59f3a10d2d2d188",
+  "notlar": "\"Selam Reis\" deyince uyanıyor. Ayarlar'dan \"Seslenince uyanmayı kur\" düğmesine bas."
 }
