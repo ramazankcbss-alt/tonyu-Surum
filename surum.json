@@ -1,7 +1,7 @@
 {
-  "kod": 9,
-  "ad": "1.8",
-  "dosya": "tonyu-9.apk",
-  "sha256": "29ce8ce39e98a28415fedf7040e0c2b2fd3bd67132ce79ea81182abd238bf6ba",
-  "notlar": "Komutlardan sonra yalnız \"Tamam\" deyip susuyor, sohbette de daha kısa konuşuyor. Uzaktan seslenince daha iyi duymalı."
+  "kod": 10,
+  "ad": "1.9",
+  "dosya": "tonyu-10.apk",
+  "sha256": "532d0b43f0333578e806f6b96f2d76c9ca6778332b866cb02f0b7f29cb43e80e",
+  "notlar": "\"Yav\", \"valla\" gibi sözleri bıraktı; düzgün ve içten konuşuyor."
 }
