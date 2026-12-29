@@ -1,7 +1,7 @@
 {
-  "kod": 13,
-  "ad": "2.2",
-  "dosya": "tonyu-13.apk",
-  "sha256": "72dcbde9d0aeac1ccbd8cf6e293319227f0dcbe6eca7ca0828cf807b47bfd37d",
-  "notlar": "\"Sesi kıs\", \"sus\" deyince artık hep yazıyla cevap veriyor. \"Sesli konuş\" deyince sesi geri geliyor."
+  "kod": 14,
+  "ad": "2.3",
+  "dosya": "tonyu-14.apk",
+  "sha256": "e0be8f8de19f130d470fb1428e1b2fb02e6da50b3c5d687805e4fbf8f7a27fea",
+  "notlar": "Reis düşünürken çıksan da sorun kaybolmuyor, cevabı hazır oluyor. Seni tanımak için ara ara soru soruyor."
 }
