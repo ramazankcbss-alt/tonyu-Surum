@@ -1,7 +1,7 @@
 {
-  "kod": 4,
-  "ad": "1.3",
-  "dosya": "tonyu-4.apk",
-  "sha256": "95ff11e2e8c4482a404d211d1c5c21a9a11e282dd262c0f8b227fc336a7c2be1",
-  "notlar": "Tonyu artık seninle tanışıyor ve öğrendiklerini Defter'e yazıyor. Notları görebilir, düzeltebilir, silebilirsin."
+  "kod": 5,
+  "ad": "1.4",
+  "dosya": "tonyu-5.apk",
+  "sha256": "4d55788d9e9c635d18e48c7477472faabf611ed0e24a8a8a4a8876557eb8368e",
+  "notlar": "Fotoğraf çekip ya da galeriden seçip sorabilirsin. Yapıştırdığın başkasına ait yazılar Defter'e karışmaz."
 }
