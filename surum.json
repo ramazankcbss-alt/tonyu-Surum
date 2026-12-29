@@ -1,7 +1,7 @@
 {
-  "kod": 12,
-  "ad": "2.1",
-  "dosya": "tonyu-12.apk",
-  "sha256": "a172757e36dbc78c1e3a5875273f1f3690350aa4b9b211c6eadf20998a82d798",
-  "notlar": "Yeni işler: internet araması, hava durumu, takvim, SMS, fener, ses, müzik, pil, tarla ve masraf kaydı. Kendi komutlarını da öğretebilirsin."
+  "kod": 13,
+  "ad": "2.2",
+  "dosya": "tonyu-13.apk",
+  "sha256": "72dcbde9d0aeac1ccbd8cf6e293319227f0dcbe6eca7ca0828cf807b47bfd37d",
+  "notlar": "\"Sesi kıs\", \"sus\" deyince artık hep yazıyla cevap veriyor. \"Sesli konuş\" deyince sesi geri geliyor."
 }
