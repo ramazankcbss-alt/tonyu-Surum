@@ -1,7 +1,7 @@
 {
-  "kod": 5,
-  "ad": "1.4",
-  "dosya": "tonyu-5.apk",
-  "sha256": "4d55788d9e9c635d18e48c7477472faabf611ed0e24a8a8a4a8876557eb8368e",
-  "notlar": "Fotoğraf çekip ya da galeriden seçip sorabilirsin. Yapıştırdığın başkasına ait yazılar Defter'e karışmaz."
+  "kod": 6,
+  "ad": "1.5",
+  "dosya": "tonyu-6.apk",
+  "sha256": "d97f287da614d66ec64b5d481c074e1ab502d7808dcb1df11b435d90c2060f77",
+  "notlar": "Yan tuşla, kilit ekranında da açılır. Uygulama açar, Play Store'da arar, alarm ve hatırlatma kurar, numara ve WhatsApp mesajı hazırlar, yol tarifi açar."
 }
