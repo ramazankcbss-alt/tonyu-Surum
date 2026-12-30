@@ -1,7 +1,7 @@
 {
-  "kod": 14,
-  "ad": "2.3",
-  "dosya": "tonyu-14.apk",
-  "sha256": "e0be8f8de19f130d470fb1428e1b2fb02e6da50b3c5d687805e4fbf8f7a27fea",
-  "notlar": "Reis düşünürken çıksan da sorun kaybolmuyor, cevabı hazır oluyor. Seni tanımak için ara ara soru soruyor."
+  "kod": 15,
+  "ad": "2.4",
+  "dosya": "tonyu-15.apk",
+  "sha256": "473df243f23df58d4c8e1c52a3c603736ddfbd13c62bb6ad992b19fd5f9d4f20",
+  "notlar": "Klavye açılınca düğmeler gizleniyor, ekran sohbete kalıyor. Uzun cevap başından gösteriliyor."
 }
