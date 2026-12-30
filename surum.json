@@ -1,7 +1,7 @@
 {
-  "kod": 19,
-  "ad": "2.8",
-  "dosya": "tonyu-19.apk",
-  "sha256": "4426a0264eb959926a6addd450b38723ea2d81e6c24da1639c37f5269a75c498",
-  "notlar": "Reis artık kendi uygulamalarını okuyabiliyor: satış, tarla, eğitim ve aile planı. Ayarlar, Uygulamalarım bölümünden bağlantı kodunu yapıştırıp giriş yap. Yalnız okur, değiştiremez; kilit ekranında kapalı."
+  "kod": 20,
+  "ad": "2.9",
+  "dosya": "tonyu-20.apk",
+  "sha256": "da5ccbf2b19e19f879146d79ada18307233e4fc5b94a38d9edf1b3522cfea27d",
+  "notlar": "Ayarlar renkli kutulu menü oldu. Reis artık şehrindeki etkinlikleri takip edip haber veriyor: Ayarlar, Etkinlikler. Hobilerini ve ölçütlerini İlgi alanlarım bölümüne yaz. Başka uygulamadaki yazı ya da ekran görüntüsünü Paylaş ile Reis’e gönderebilirsin."
 }
