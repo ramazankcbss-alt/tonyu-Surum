@@ -1,7 +1,7 @@
 {
-  "kod": 20,
-  "ad": "2.9",
-  "dosya": "tonyu-20.apk",
-  "sha256": "da5ccbf2b19e19f879146d79ada18307233e4fc5b94a38d9edf1b3522cfea27d",
-  "notlar": "Ayarlar renkli kutulu menü oldu. Reis artık şehrindeki etkinlikleri takip edip haber veriyor: Ayarlar, Etkinlikler. Hobilerini ve ölçütlerini İlgi alanlarım bölümüne yaz. Başka uygulamadaki yazı ya da ekran görüntüsünü Paylaş ile Reis’e gönderebilirsin."
+  "kod": 21,
+  "ad": "3.0",
+  "dosya": "tonyu-21.apk",
+  "sha256": "b9f346c697a5ab44de19a273b1f1ed5546a0f0082a8e739dccbb4ae04bd6b6f0",
+  "notlar": "Defterdeki notlar artık gizli: yazıları görmek için parmak izin gerekir. Reis hatırlamaya devam eder ama aile, sağlık, para, dert gibi özel konuları not etmez. Eski özel notları Defter bölümünden tek düğmeyle silebilirsin."
 }
