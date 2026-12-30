@@ -1,7 +1,7 @@
 {
-  "kod": 15,
-  "ad": "2.4",
-  "dosya": "tonyu-15.apk",
-  "sha256": "473df243f23df58d4c8e1c52a3c603736ddfbd13c62bb6ad992b19fd5f9d4f20",
-  "notlar": "Klavye açılınca düğmeler gizleniyor, ekran sohbete kalıyor. Uzun cevap başından gösteriliyor."
+  "kod": 16,
+  "ad": "2.5",
+  "dosya": "tonyu-16.apk",
+  "sha256": "b15196ee0327f8719b596c8d33113e5abc0b52b10bea9910982f7d0223d67d8a",
+  "notlar": "İnternet araması düzeltildi. Arama çalışmazsa artık sebebini gösteriyor."
 }
