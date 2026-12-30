@@ -1,7 +1,7 @@
 {
-  "kod": 18,
-  "ad": "2.7",
-  "dosya": "tonyu-18.apk",
-  "sha256": "82fe15bae885db9fd2fce9f7b40e836385ef94fd7180de22a6a0b0bc170e9e78",
-  "notlar": "Reis artık ne işe yaradığını, neleri yapıp yapamadığını ve nasıl davranması gerektiğini biliyor."
+  "kod": 19,
+  "ad": "2.8",
+  "dosya": "tonyu-19.apk",
+  "sha256": "4426a0264eb959926a6addd450b38723ea2d81e6c24da1639c37f5269a75c498",
+  "notlar": "Reis artık kendi uygulamalarını okuyabiliyor: satış, tarla, eğitim ve aile planı. Ayarlar, Uygulamalarım bölümünden bağlantı kodunu yapıştırıp giriş yap. Yalnız okur, değiştiremez; kilit ekranında kapalı."
 }
