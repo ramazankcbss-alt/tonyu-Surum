@@ -1,7 +1,7 @@
 {
-  "kod": 16,
-  "ad": "2.5",
-  "dosya": "tonyu-16.apk",
-  "sha256": "b15196ee0327f8719b596c8d33113e5abc0b52b10bea9910982f7d0223d67d8a",
-  "notlar": "İnternet araması düzeltildi. Arama çalışmazsa artık sebebini gösteriyor."
+  "kod": 17,
+  "ad": "2.6",
+  "dosya": "tonyu-17.apk",
+  "sha256": "db7fdb576731af103e4fdbbe49c6ec460e2e9c7153f7bf2a8d7f3f5f2b81b879",
+  "notlar": "Web sitelerinin içine girip inceliyor, firmaları araştırıp öneri veriyor ve bulduklarını aklında tutuyor."
 }
